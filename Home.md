@@ -1,7 +1,5 @@
 Welcome to the kam_remake wiki!
 
-![](https://github.com/Kromster80/kam_remake/wiki/img/kam_remake_2010_12_31.jpg)
-
 * [AI](https://github.com/Kromster80/kam_remake/wiki/AI)
 * [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)
 * [Contributions](https://github.com/Kromster80/kam_remake/wiki/Contributions)
