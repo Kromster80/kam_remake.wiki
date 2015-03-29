@@ -1,9 +1,6 @@
-#summary Keyboard shortcuts and mouse controls list
-#labels Featured
+Keyboard shortcuts and mouse controls list
 
-= List of controls and shortcuts available in game =
-
-The following shortcuts are available in the game:
+### List of controls and shortcuts available in game
 
 <b>Esc</b> closes the open message or active tab in the game menu<br>
 <b>F1-F4</b> opens corresponding tab in the gameplay menu<br>
