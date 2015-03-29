@@ -1,0 +1,1 @@
+[Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)
