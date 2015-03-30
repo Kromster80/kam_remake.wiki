@@ -8,7 +8,7 @@ Script has 3 ways of interacting with the game - **Events**, **States** and **Ac
 
 Script file consists of several parts:
 
-<pre><code>//Global constants section,  accessible from any place in the script.</code><pre><br>
+<pre><code>//Global constants section,  accessible from any place in the script.</code></pre><br>
 `//Useful to make parameters easy to change in one place.`<br>
 `const MY_CONSTANT = 7; //by convention constants are written in upper case`<br>
 `//Global variables section, accessible from any place in the script and stored in game memory`<br>
