@@ -1,19 +1,19 @@
 
 #### Entities
-* **Dynamic Script** – 
-* **Group** – 
-* **Hand** – 
-* **MapObject** – 
-* **NavMesh** – 
-* **Resource** – 
-* **Static Script** – 
-* **Terrain** – 
-* **Unit** – 
-* **Ware** – 
+* **Dynamic Script**
+* **Group**
+* **Hand**
+* **MapObject**
+* **NavMesh**
+* **Resource**
+* **Static Script**
+* **Terrain**
+* **Unit**
+* **Ware**
 
 #### Terms
 Ingame terms used in the code:
-* **Peacetime** – 
+* **Peacetime**
 
 #### Acronyms
 General acronyms used in code and chat
