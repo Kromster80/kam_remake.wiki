@@ -8,85 +8,81 @@ Script has 3 ways of interacting with the game - *Events*, *States* and *Actions
 
 Script file consists of several parts:
 
-{{{
-//Global constants section,  accessible from any place in the script.
-//Useful to make parameters easy to change in one place.
-const
-  MY_CONSTANT = 7; //by convention constants are written in upper case
+`//Global constants section,  accessible from any place in the script.`
+`//Useful to make parameters easy to change in one place.`
+`const`
+  `MY_CONSTANT = 7; //by convention constants are written in upper case`
 
-//Global variables section, accessible from any place in the script and stored in game memory
-var
-  I: Integer; //variable number
-  A: array [0..3] of Boolean; //array of 4 booleans accessible as A[0], A[1] etc.
+`//Global variables section, accessible from any place in the script and stored in game memory`
+`var`
+  `I: Integer; //variable number`
+  `A: array [0..3] of Boolean; //array of 4 booleans accessible as A[0], A[1] etc.`
 
-//Event handler, when the event happens ingame this function gets called
-procedure OnHouseBuilt(..); //Each event has different input parameters list
-var //Local variables, they exist only within this procedure
-  L: Integer; //variable number 
-begin
-  //Event code
-  L := 7; //assignment of number to a variable
-  Actions.ShowMsg(L,'hello'); //Calling a games action with 2 parameters: L and a string 'hello'
-end;
+`//Event handler, when the event happens ingame this function gets called`
+`procedure OnHouseBuilt(..); //Each event has different input parameters list`
+`var //Local variables, they exist only within this procedure`
+  `L: Integer; //variable number `
+`begin`
+  `//Event code`
+  `L := 7; //assignment of number to a variable`
+  `Actions.ShowMsg(L,'hello'); //Calling a games action with 2 parameters: L and a string 'hello'`
+`end;`
 
-//Event handler for "tick" event, which happens 10 times per second (on each game logic update).
-procedure OnTick;
-begin
-  //Code here
-  if States.GameTime = 60 then //Check game time and show a message
-    Actions.ShowMsg(0,'<$3>'); //<$3> is markup to fetch text ID 3 from LIBX translation file
-end;
-}}}
+`//Event handler for "tick" event, which happens 10 times per second (on each game logic update).`
+`procedure OnTick;`
+`begin`
+  `//Code here`
+  `if States.GameTime = 60 then //Check game time and show a message`
+    `Actions.ShowMsg(0,'<>'); //<> is markup to fetch text ID 3 from LIBX translation file`
+`end;`
 
 Here is Battle Tutorial script explained:
 
-{{{
-procedure OnPlayerDefeated(aIndex: Integer);
-begin
-  if aIndex = 2 then Actions.ShowMsg(0, '<$2>');
-  if aIndex = 3 then Actions.ShowMsg(0, '<$3>');
-  if aIndex = 4 then Actions.ShowMsg(0, '<$4>');
-end;
+`procedure OnPlayerDefeated(aIndex: Integer);`
+`begin`
+  `if aIndex = 2 then Actions.ShowMsg(0, '<>');`
+  `if aIndex = 3 then Actions.ShowMsg(0, '<>');`
+  `if aIndex = 4 then Actions.ShowMsg(0, '<>');`
+`end;`
 
-procedure OnTick;
-begin
-  if States.GameTime = 20 then 
-    Actions.ShowMsg(0, '<$1>');
-end;
-}}}
+`procedure OnTick;`
+`begin`
+  `if States.GameTime = 20 then `
+    `Actions.ShowMsg(0, '<>');`
+`end;`
 
 Above line means that when `PlayerDefeated` event comes from the game, we check the index of the player that was defeated (aIndex) and issue a command to show certain message to specified player (0, who is human). Also, each tick we check the games time and on tick 20 (2 seconds from mission starting) we show another message. Message text is retrieved from the mission's .LIBX file using the markup <$123> (fetches text ID 123 from LIBX), meaning it will be in the player's own language if a translation has been made.
 
 
-==Global campaign data==
+####Global campaign data
 This feature allows you to store data between missions in a campaign. First, create a file in your campaign folder `campaigndata.script`. In that file you must put the definition of the data you want to store. We recommend using a record so you can easily add more data in the future. Here is an example `campaigndata.script`:
-{{{
-record
-  Mission1: record
-    SoldiersRemaining: Integer;
-    TimeOfVictory: Integer;
-  end;
-  Mission2: record
-    Army: array of record
-                     UnitType, X, Y: Integer;
-                   end;
-    TimeOfVictory: Integer;
-  end;
-end;
-}}}
+
+`record`
+  `Mission1: record`
+    `SoldiersRemaining: Integer;`
+    `TimeOfVictory: Integer;`
+  `end;`
+  `Mission2: record`
+    `Army: array of record`
+                     `UnitType, X, Y: Integer;`
+                   `end;`
+    `TimeOfVictory: Integer;`
+  `end;`
+`end;`
+
 The data can then be accessed and modified with the global variable `CampaignData` (the type is TCampaignData), for example: `CampaignData.Mission1.TimeOfVictory`. The data is stored in the user's campaign progress file (Saves\Campaigns.dat).
  * The data will be loaded when a campaign mission is started, and saved whenever the user exits, regardless of whether they won the mission. This allows you to record information about failed attempts. If you only want to record data when the user wins the mission, you should only save data into the global variable `CampaignData` within the event `OnPlayerVictory`.
  * The user may go back and play an earlier mission, so it is advised to separate the data which each mission will modify, as shown in the above example. In other words, don't reuse the same structures in every mission since missions might be played out of order.
 
 
-==Other resources==
- * *Lookup tables* (unit/house/ware types): MissionScriptsLookups
- * *Scripting tutorial*: MissionScriptsDynamicTutorial
- * *Scripting hints*: MissionScriptsHints
- * *Language reference*: http://www.delphibasics.co.uk/ (note: our scripts don't have all the features of Delphi, but this is still a useful reference)
+####Other resources
+ * **Lookup tables** (unit/house/ware types): MissionScriptsLookups
+ * **Scripting tutorial**: MissionScriptsDynamicTutorial
+ * **Scripting hints**: MissionScriptsHints
+ * **Language reference**: http://www.delphibasics.co.uk/ (note: our scripts don't have all the features of Delphi, but this is still a useful reference)
 
 
-===Events===
+#####Events
 
 || Version || Event || Description || Parameters and types ||
 || 6570 || `OnBeacon` || Occurs when a player places a beacon on the map. || aPlayerIndex: Integer; //Player who placed it <br> aX: Integer; //X coordinate of the beacon <br> aY: Integer; //Y coordinate of the beacon ||
@@ -115,15 +111,13 @@ The data can then be accessed and modified with the global variable `CampaignDat
 || 5884 || `OnUnitWounded` || Happens when unit is wounded. Attacker can be a warrior, recruit in tower or unknown (-1) || aUnitID: Integer; //UnitID who was wounded <br> AttackerID: Integer; //Unit who attacked the unit ||
 || 5057 || `OnWarriorEquipped` || Occurs when player equips a warrior || aUnitID: Integer; //UnitID of the warrior that was equipped <br> aGroupID: Integer; //GroupID of the warrior that was equipped ||
 
-Events are written in a form *procedure EVENT_NAME(EVENT_PARAMETERS);* like so:
-{{{
-procedure OnHouseBuilt(aHouseID: Integer);
-begin
-  //code
-end;
-}}}
+Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
+`procedure OnHouseBuilt(aHouseID: Integer);`
+`begin`
+`//code`
+`end;`
 
-===States===
+####States
 All states parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
 || Version || State || Description || Query parameters || Type of return value ||
@@ -234,12 +228,10 @@ All states parameters are numeric and get mapped to unit/house types according t
 || 6001 || `WareTypeName` || Returns the the translated name of the specified ware type. Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is decoded on output, not the actual translated text. Therefore string operations like !LowerCase will not work. || 1 - Ware type || !AnsiString ||
 
 States are queried in a form *States.STATE_NAME(STATE_PARAMETERS)* like so:
-{{{
-if States.PlayerCount > 5 then
-  A := States.UnitCount(1);
-}}}
+`if States.PlayerCount > 5 then`
+`    A := States.UnitCount(1);`
 
-===Actions===
+####Actions
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
 || Version || Action || Description || Parameters (Integer) || Return value () ||
@@ -355,7 +347,5 @@ All action parameters are numeric and get mapped to unit/house types according t
 || - || `UnitPositionSet` || Magically move unit from one place to another (?) ||
 
 Actions are placed in a form *Actions.ACT_NAME(ACT_PARAMETERS);* like so:
-{{{
-if States.GameTime = 300 then
-  Actions.PlayerDefeat(0); //Defeat 1st player
-}}}
+`if States.GameTime = 300 then`
+  `Actions.PlayerDefeat(0); //Defeat 1st player`
