@@ -24,10 +24,10 @@ begin
 	//Event code
 	L := 7; //assignment of number to a variable
 	Actions.ShowMsg(L,'hello'); //Calling a games action with 2 parameters: L and a string 'hello'
-end;`
+end;
 
 //Event handler for "tick" event, which happens 10 times per second (on each game logic update).
-procedure OnTick;`
+procedure OnTick;
 begin
 	//Code here
 	if States.GameTime = 60 then //Check game time and show a message
@@ -35,19 +35,19 @@ begin
 end;</code></pre>
 
 Here is Battle Tutorial script explained:
+<pre><code>
+procedure OnPlayerDefeated(aIndex: Integer);
+begin
+	if aIndex = 2 then Actions.ShowMsg(0, '<>');
+	if aIndex = 3 then Actions.ShowMsg(0, '<>');
+	if aIndex = 4 then Actions.ShowMsg(0, '<>');
+end;
 
-`procedure OnPlayerDefeated(aIndex: Integer);`
-`begin`
-  `if aIndex = 2 then Actions.ShowMsg(0, '<>');`
-  `if aIndex = 3 then Actions.ShowMsg(0, '<>');`
-  `if aIndex = 4 then Actions.ShowMsg(0, '<>');`
-`end;`
-
-`procedure OnTick;`
-`begin`
-  `if States.GameTime = 20 then `
-    `Actions.ShowMsg(0, '<>');`
-`end;`
+procedure OnTick;
+begin
+	if States.GameTime = 20 then 
+		Actions.ShowMsg(0, '<>');
+end;</code></pre>
 
 Above line means that when `PlayerDefeated` event comes from the game, we check the index of the player that was defeated (aIndex) and issue a command to show certain message to specified player (0, who is human). Also, each tick we check the games time and on tick 20 (2 seconds from mission starting) we show another message. Message text is retrieved from the mission's .LIBX file using the markup <$123> (fetches text ID 123 from LIBX), meaning it will be in the player's own language if a translation has been made.
 
@@ -55,18 +55,19 @@ Above line means that when `PlayerDefeated` event comes from the game, we check 
 ####Global campaign data
 This feature allows you to store data between missions in a campaign. First, create a file in your campaign folder `campaigndata.script`. In that file you must put the definition of the data you want to store. We recommend using a record so you can easily add more data in the future. Here is an example `campaigndata.script`:
 
-`record`
-  `Mission1: record`
-    `SoldiersRemaining: Integer;`
-    `TimeOfVictory: Integer;`
-  `end;`
-  `Mission2: record`
-    `Army: array of record`
-                     `UnitType, X, Y: Integer;`
-                   `end;`
-    `TimeOfVictory: Integer;`
-  `end;`
-`end;`
+<pre><code>
+record
+	Mission1: record
+		SoldiersRemaining: Integer;
+		TimeOfVictory: Integer;
+	end;
+	Mission2: record
+		Army: array of record
+			UnitType, X, Y: Integer;
+		end;
+		TimeOfVictory: Integer;
+	end;`
+end;</code></pre>
 
 The data can then be accessed and modified with the global variable `CampaignData` (the type is TCampaignData), for example: `CampaignData.Mission1.TimeOfVictory`. The data is stored in the user's campaign progress file (Saves\Campaigns.dat).
  * The data will be loaded when a campaign mission is started, and saved whenever the user exits, regardless of whether they won the mission. This allows you to record information about failed attempts. If you only want to record data when the user wins the mission, you should only save data into the global variable `CampaignData` within the event `OnPlayerVictory`.
@@ -112,10 +113,11 @@ The data can then be accessed and modified with the global variable `CampaignDat
 </table>
 
 Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
-`procedure OnHouseBuilt(aHouseID: Integer);`
-`begin`
-`//code`
-`end;`
+<pre><code>
+procedure OnHouseBuilt(aHouseID: Integer);
+begin
+	//code
+end;</code></pre>
 
 ####States
 All states parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
@@ -228,8 +230,9 @@ All states parameters are numeric and get mapped to unit/house types according t
 || 6001 || `WareTypeName` || Returns the the translated name of the specified ware type. Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is decoded on output, not the actual translated text. Therefore string operations like !LowerCase will not work. || 1 - Ware type || !AnsiString ||
 
 States are queried in a form *States.STATE_NAME(STATE_PARAMETERS)* like so:
-`if States.PlayerCount > 5 then`
-`    A := States.UnitCount(1);`
+<pre><code>
+if States.PlayerCount > 5 then
+	A := States.UnitCount(1);</code></pre>
 
 ####Actions
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
@@ -347,5 +350,6 @@ All action parameters are numeric and get mapped to unit/house types according t
 || - || `UnitPositionSet` || Magically move unit from one place to another (?) ||
 
 Actions are placed in a form *Actions.ACT_NAME(ACT_PARAMETERS);* like so:
-`if States.GameTime = 300 then`
-  `Actions.PlayerDefeat(0); //Defeat 1st player`
+<pre><code>
+if States.GameTime = 300 then
+	Actions.PlayerDefeat(0); //Defeat 1st player</code></pre>
