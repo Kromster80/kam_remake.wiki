@@ -84,7 +84,7 @@ The data can then be accessed and modified with the global variable `CampaignDat
 
 <table>
 	<tr><th>Version</th><th>Event</th><th>Description</th><th>Parameters and types</th></tr>
-	<tr><td>6570</td><td>`OnBeacon`</td><td>Occurs when a player places a beacon on the map.</td><td>`aPlayerIndex: Integer; //Player who placed it`<br>`aX: Integer; //X coordinate of the beacon`<br>`aY: Integer; //Y coordinate of the beacon.`</td></tr>
+	<tr><td>6570</td><td><code>OnBeacon</code></td><td>Occurs when a player places a beacon on the map.</td><td>`aPlayerIndex: Integer; //Player who placed it`<br>`aX: Integer; //X coordinate of the beacon`<br>`aY: Integer; //Y coordinate of the beacon.`</td></tr>
 	<tr><td>6114</td><td>`OnHouseAfterDestroyed`</td><td>Occurs after a house is destroyed and has been completely removed from the game, meaning the area it previously occupied can be used. If you need more information about the house use the !OnHouseDestroyed event.</td><td>`aHouseType: Integer; //Type of the house`<br>`aOwner: Integer; //Index of player who owned it`<br>`aX: Integer; //X coordinate of the house`<br>`aY: Integer; //Y coordinate of the house`</td></tr>
 	<tr><td>5057</td><td>`OnHouseBuilt`</td><td>Occurs when player has built a house </td><td> aHouseID: Integer; //HouseID of the house that was built</td></tr>
 	<tr><td>5882</td><td>`OnHouseDamaged`</td><td>Occurs when a house is damaged by the enemy soldier. If !AttackerIndex is -1 the house was damaged some other way, such as from Actions.!HouseAddDamage.</td><td>`aHouseID: Integer; //House that is damaged`<br>`aAttackerIndex: Integer; //UnitID of attacker`</td></tr>
