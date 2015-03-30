@@ -35,8 +35,7 @@ begin
 end;</code></pre>
 
 Here is Battle Tutorial script explained:
-<pre><code>
-procedure OnPlayerDefeated(aIndex: Integer);
+<pre><code>procedure OnPlayerDefeated(aIndex: Integer);
 begin
 	if aIndex = 2 then Actions.ShowMsg(0, '<>');
 	if aIndex = 3 then Actions.ShowMsg(0, '<>');
@@ -55,8 +54,7 @@ Above line means that when `PlayerDefeated` event comes from the game, we check 
 ####Global campaign data
 This feature allows you to store data between missions in a campaign. First, create a file in your campaign folder `campaigndata.script`. In that file you must put the definition of the data you want to store. We recommend using a record so you can easily add more data in the future. Here is an example `campaigndata.script`:
 
-<pre><code>
-record
+<pre><code>record
 	Mission1: record
 		SoldiersRemaining: Integer;
 		TimeOfVictory: Integer;
@@ -230,8 +228,7 @@ All states parameters are numeric and get mapped to unit/house types according t
 || 6001 || `WareTypeName` || Returns the the translated name of the specified ware type. Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is decoded on output, not the actual translated text. Therefore string operations like !LowerCase will not work. || 1 - Ware type || !AnsiString ||
 
 States are queried in a form *States.STATE_NAME(STATE_PARAMETERS)* like so:
-<pre><code>
-if States.PlayerCount > 5 then
+<pre><code>if States.PlayerCount > 5 then
 	A := States.UnitCount(1);</code></pre>
 
 ####Actions
@@ -350,6 +347,5 @@ All action parameters are numeric and get mapped to unit/house types according t
 || - || `UnitPositionSet` || Magically move unit from one place to another (?) ||
 
 Actions are placed in a form *Actions.ACT_NAME(ACT_PARAMETERS);* like so:
-<pre><code>
-if States.GameTime = 300 then
+<pre><code>if States.GameTime = 300 then
 	Actions.PlayerDefeat(0); //Defeat 1st player</code></pre>
