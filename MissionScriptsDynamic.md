@@ -8,9 +8,11 @@ Script has 3 ways of interacting with the game - *Events*, *States* and *Actions
 
 Script file consists of several parts:
 
-`//Global constants section,  accessible from any place in the script.'
-'//Useful to make parameters easy to change in one place.'
-'const MY_CONSTANT = 7; //by convention constants are written in upper case`
+`//Global constants section,  accessible from any place in the script.`
+
+`//Useful to make parameters easy to change in one place.`
+
+`const MY_CONSTANT = 7; //by convention constants are written in upper case`
 
 `//Global variables section, accessible from any place in the script and stored in game memory`
 `var`
