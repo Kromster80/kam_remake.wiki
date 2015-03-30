@@ -10,29 +10,29 @@ Script file consists of several parts:
 
 <pre><code>//Global constants section,  accessible from any place in the script.
 //Useful to make parameters easy to change in one place.
-`const MY_CONSTANT = 7; //by convention constants are written in upper case
+const MY_CONSTANT = 7; //by convention constants are written in upper case
 //Global variables section, accessible from any place in the script and stored in game memory
 var
-    I: Integer; //variable number
-    A: array [0..3] of Boolean; //array of 4 booleans accessible as A[0], A[1] etc.</code></pre>
+	I: Integer; //variable number
+	A: array [0..3] of Boolean; //array of 4 booleans accessible as A[0], A[1] etc.
 
-`//Event handler, when the event happens ingame this function gets called`
-`procedure OnHouseBuilt(..); //Each event has different input parameters list`
-`var //Local variables, they exist only within this procedure`
-  `L: Integer; //variable number `
-`begin`
-  `//Event code`
-  `L := 7; //assignment of number to a variable`
-  `Actions.ShowMsg(L,'hello'); //Calling a games action with 2 parameters: L and a string 'hello'`
-`end;`
+//Event handler, when the event happens ingame this function gets called
+procedure OnHouseBuilt(..); //Each event has different input parameters list
+var //Local variables, they exist only within this procedure
+	L: Integer; //variable number 
+begin
+	//Event code
+	L := 7; //assignment of number to a variable
+	Actions.ShowMsg(L,'hello'); //Calling a games action with 2 parameters: L and a string 'hello'
+end;`
 
-`//Event handler for "tick" event, which happens 10 times per second (on each game logic update).`
-`procedure OnTick;`
-`begin`
-  `//Code here`
-  `if States.GameTime = 60 then //Check game time and show a message`
-    `Actions.ShowMsg(0,'<>'); //<> is markup to fetch text ID 3 from LIBX translation file`
-`end;`
+//Event handler for "tick" event, which happens 10 times per second (on each game logic update).
+procedure OnTick;`
+begin
+	//Code here
+	if States.GameTime = 60 then //Check game time and show a message
+		Actions.ShowMsg(0,'<>'); //<> is markup to fetch text ID 3 from LIBX translation file
+end;</code></pre>
 
 Here is Battle Tutorial script explained:
 
