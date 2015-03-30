@@ -1,53 +1,47 @@
-#summary Mission settings in mission_name.txt
+#Mission settings in mission_name.txt
 
-= Flags =
+###Flags
 
-===`Author`===
+#####`Author`
 Text string. Author(s) of the map.
 
-===`BigDesc`===
+#####`BigDesc`
 Text string. Large description shown in SingleMap menu when player chooses the map
 
-===`BigDescLIBX`===
+#####`BigDescLIBX`
 Followed by Id of the string to take from mission libx file. Large description shown in SingleMap menu when player chooses the map. Allows for localized mission description.
 
-===`SmallDesc`===
+#####`SmallDesc`
 Text string. Map description given in few words.
 
-===`SmallDescLIBX`===
+#####`SmallDescLIBX`
 Followed by Id of the string to take from mission libx file. Map description given in few words. Allows for localized mission description.
 
-===`SetCoop`===
+#####`SetCoop`
 Flag is set if it exists. Sets this mission as cooperative (different list in multiplayer lobby). Includes `BlockPeacetime`, `BlockTeamSelection`, `BlockFullMapPreview` flags.
 
-===`SetSpecial`===
+#####`SetSpecial`
 Flag is set if it exists. Sets this mission as special (different list in multiplayer lobby)
 
-===`BlockPeacetime`===
+#####`BlockPeacetime`
 Flag is set if it exists. Disables peacetime selection in the lobby (automatically set for coop and battles)
 
-===`BlockTeamSelection`===
+#####`BlockTeamSelection`
 Flag is set if it exists. Disables team selection in the lobby, alliances from mission will be used (automatically set for coop)
 
-===`BlockFullMapPreview`===
+#####`BlockFullMapPreview`
 Flag is set if it exists. Disables the entire map being revealed in the lobby preview (automatically set for coop)
 
-= Example =
-{{{
-Title
-Twenty Seven
+###Example
 
-Author
-Map Author
+`Title`
+`Twenty Seven`
 
-SmallDesc
-Story about faith and honor
+`Author`
+`Map Author`
 
-BigDesc
-1
+`SmallDesc`
+`Story about faith and honor`
 
-SetSpecial
-
-BlockPeacetime
-
-}}}
+`BigDesc`
+`1`
