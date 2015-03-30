@@ -1,7 +1,6 @@
-#summary Advanced mission scripts description (.script)
-#labels Featured
+### Advanced mission scripts description (.script)
 
-= Mission scripts =
+#### Mission scripts
 
 Missions can be easily extended with custom scripts to add special events to them. Each missions script is located in `\Maps\map_name\map_name.script` file, which can be opened in any plain text editor (e.g. Notepad). Scripts are written in !PascalScript language (syntax is very similar to usual Pascal).
 
