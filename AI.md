@@ -1,5 +1,5 @@
 #Explanation of certain AI functionality
-Лишняя правка)
+
 ###Attacks
 
 AI attacks are defined by the following parameters:
