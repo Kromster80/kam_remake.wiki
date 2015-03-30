@@ -1,6 +1,6 @@
 #summary Explanation of certain AI functionality
 
-= Attacks =
+###Attacks
 
 AI attacks are defined by the following parameters:
  * Type (Repeating or Once)
