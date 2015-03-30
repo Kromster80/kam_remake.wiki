@@ -34,7 +34,7 @@ If **choose randomly** the AI will repeatedly take one of each group type until 
 
 Otherwise the AI will take the **number of each group type** you specified. If that still isn't as large as **number of soldiers to attack** then the AI takes more groups out of the types you specified until it has at least **number of soldiers to attack**. This guarantees the attack will have at least **number of soldiers to attack**, even if some groups it selects are small.
 
-The AI will never split groups, so sometimes it may take more than **number of soldiers to attack** in order to take a full group rather than splitting it.
+_The AI will never split groups, so sometimes it may take more than **number of soldiers to attack** in order to take a full group rather than splitting it._
 ----
 ###Army types
 ####Iron then leather (default, used in original campaigns)
