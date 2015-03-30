@@ -4,7 +4,7 @@ Welcome to the kam_remake wiki!
 * [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)
 * [Contributions](https://github.com/Kromster80/kam_remake/wiki/Contributions)
 * [Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)
-* [Dictionary](https://github.com/Kromster80/kam_remake/wiki/Dictionary)
+* [Glossary](https://github.com/Kromster80/kam_remake/wiki/Glossary)
 * [House unlocking order](https://github.com/Kromster80/kam_remake/wiki/House-unlocking-order)
 * [Mission Editing](https://github.com/Kromster80/kam_remake/wiki/Mission-Editing)
 
