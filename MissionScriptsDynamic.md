@@ -14,7 +14,7 @@ Script file consists of several parts:
 `//Global variables section, accessible from any place in the script and stored in game memory`<br>
 `var`<br>
 <tab>`I: Integer; //variable number`<br>
-`    A: array [0..3] of Boolean; //array of 4 booleans accessible as A[0], A[1] etc.`
+    `A: array [0..3] of Boolean; //array of 4 booleans accessible as A[0], A[1] etc.`
 
 `//Event handler, when the event happens ingame this function gets called`
 `procedure OnHouseBuilt(..); //Each event has different input parameters list`
