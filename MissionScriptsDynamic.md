@@ -110,6 +110,7 @@ The data can then be accessed and modified with the global variable `CampaignDat
 | 5057 | `OnWarriorEquipped` | Occurs when player equips a warrior | `aUnitID: Integer; //UnitID of the warrior that was equipped` <br> `aGroupID: Integer; //GroupID of the warrior that was equipped` |
 
 Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
+
     procedure OnHouseBuilt(aHouseID: Integer);
     begin
     	//code
@@ -226,7 +227,8 @@ All states parameters are numeric and get mapped to unit/house types according t
 | 6001 | `UnitTypeName` | Returns the the translated name of the specified unit type. Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is decoded on output, not the actual translated text. Therefore string operations like !LowerCase will not work. | 1 - Unit type | !AnsiString |
 | 6001 | `WareTypeName` | Returns the the translated name of the specified ware type. Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is decoded on output, not the actual translated text. Therefore string operations like !LowerCase will not work. | 1 - Ware type | !AnsiString |
 
-States are queried in a form *States.STATE_NAME(STATE_PARAMETERS)* like so:
+States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
+
     if States.PlayerCount > 5 then
     	A := States.UnitCount(1);
 
@@ -347,5 +349,6 @@ All action parameters are numeric and get mapped to unit/house types according t
 | - | `UnitPositionSet` | Magically move unit from one place to another (?) |
 
 Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
+
     if States.GameTime = 300 then
     	Actions.PlayerDefeat(0); //Defeat 1st player
