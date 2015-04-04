@@ -6,17 +6,18 @@ This page contains lookup tables for the indexes used in dynamic (.script) and s
 
 
 = Unit types =
-|| *Index* || *Unit type* ||
-|| 0 ||Serf || || 10 ||Stone Mason || || 20 ||Pikeman || || 30 ||Wolf||
-|| 1 ||Woodcutter || || 11 ||Blacksmith || || 21 ||Scout || || 31 ||Fish||
-|| 2 ||Miner || || 12 ||Metallurgist || || 22 ||Knight || || 32 ||Seasnake||
-|| 3 ||Animal Breeder || || 13 ||Recruit || || 23 ||Barbarian || || 33 ||Seastar||
-|| 4 ||Farmer || || 14 ||Militia || || 24 ||Rebel || || 34 ||Crab||
-|| 5 ||Carpenter || || 15 ||Axe Fighter || || 25 ||Rogue || || 35 ||Water flower||
-|| 6 ||Baker || || 16 ||Sword Fighter || || 26 ||Warrior || || 36 ||Water leaf||
-|| 7 ||Butcher || || 17 ||Bowman || || 27 ||Vagabond || || 37 ||Duck||
-|| 8 ||Fisherman || || 18 ||Crossbowman ||
-|| 9 ||Laborer || || 19 ||Lance Carrier ||
+| ID | Unit type | ID | Unit type | ID | Unit type |
+| -- | --------- | -- | --------- | -- | --------- |
+| 0 |Serf | | 10 |Stone Mason | | 20 |Pikeman | | 30 |Wolf|
+| 1 |Woodcutter | | 11 |Blacksmith | | 21 |Scout | | 31 |Fish|
+| 2 |Miner | | 12 |Metallurgist | | 22 |Knight | | 32 |Seasnake|
+| 3 |Animal Breeder | | 13 |Recruit | | 23 |Barbarian | | 33 |Seastar|
+| 4 |Farmer | | 14 |Militia | | 24 |Rebel | | 34 |Crab|
+| 5 |Carpenter | | 15 |Axe Fighter | | 25 |Rogue | | 35 |Water flower|
+| 6 |Baker | | 16 |Sword Fighter | | 26 |Warrior | | 36 |Water leaf|
+| 7 |Butcher | | 17 ||Bowman | | 27 |Vagabond | | 37 |Duck|
+| 8 |Fisherman | | 18 |Crossbowman |
+| 9 |Laborer | | 19 |Lance Carrier |
 
 
 Note: Animals indexes above (30-37) are for dynamic scripts only, static scripts use 24-31 for animals in the !SET_UNIT command (for KaM compatibility).
