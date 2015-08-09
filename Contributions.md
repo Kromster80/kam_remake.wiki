@@ -24,7 +24,6 @@ Experimental research items:
   * New user interface
   * New design for menu elements
   * Weather and day/night effects (clouds, rain, night, fog, snow, etc..)
-  * 
 
 Please contact us for additional details and requirements description if you plan to pick any of the tasks, so we could discuss it.
 
@@ -53,7 +52,6 @@ Experimental areas:
 The project needs:
   * New ambient sound effects (birds, wind, water tide, etc.)
   * New music tracks
-  * 
 
 ### Writing
 
