@@ -4,7 +4,7 @@
 * [Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)
 * [Glossary](https://github.com/Kromster80/kam_remake/wiki/Glossary)
 * [House unlocking order](https://github.com/Kromster80/kam_remake/wiki/House-unlocking-order)
-* [Mission Editing](https://github.com/Kromster80/kam_remake/wiki/Mission-Editing)
+* [Mission Editing (Scripting)](https://github.com/Kromster80/kam_remake/wiki/Mission-Editing)
 * [Modding Graphics](https://github.com/Kromster80/kam_remake/wiki/Modding-graphics)
 * [Project Compilation](https://github.com/Kromster80/kam_remake/wiki/ProjectCompilation)
 * [Text Color](https://github.com/Kromster80/kam_remake/wiki/TextColor)
