@@ -1,20 +1,18 @@
 Welcome to the KaM Remake wiki!
 
-* [AI](https://github.com/Kromster80/kam_remake/wiki/AI)
-* [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)
-* [Contributions](https://github.com/Kromster80/kam_remake/wiki/Contributions)
-* [Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)
-* [Glossary](https://github.com/Kromster80/kam_remake/wiki/Glossary)
-* [House unlocking order](https://github.com/Kromster80/kam_remake/wiki/House-unlocking-order)
-* [Mission Editing](https://github.com/Kromster80/kam_remake/wiki/Mission-Editing)
-
-* [MissionDescription](https://github.com/Kromster80/kam_remake/wiki/MissionDescription)
-* [MissionScriptsDynamic](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamic)
-* [MissionScriptsDynamicTutorial](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicTutorial)
-* [MissionScriptsHints](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsHints)
-* [MissionScriptsLookups](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsLookups)
-* [MissionScriptsStatic](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsStatic)
-
-* [Modding-graphics](https://github.com/Kromster80/kam_remake/wiki/Modding-graphics)
-* [ProjectCompilation](https://github.com/Kromster80/kam_remake/wiki/ProjectCompilation)
-* [TextColor](https://github.com/Kromster80/kam_remake/wiki/TextColor)
+* [AI](https://github.com/Kromster80/kam_remake/wiki/AI)<br>
+* [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)<br>
+* [Contributions](https://github.com/Kromster80/kam_remake/wiki/Contributions)<br>
+* [Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)<br>
+* [Glossary](https://github.com/Kromster80/kam_remake/wiki/Glossary)<br>
+* [House Unlocking Order](https://github.com/Kromster80/kam_remake/wiki/House-unlocking-order)<br>
+* [Mission Editing](https://github.com/Kromster80/kam_remake/wiki/Mission-Editing)<br>
+  * [Mission Description](https://github.com/Kromster80/kam_remake/wiki/MissionDescription)<br>
+  * [Mission Scripts Dynamic](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamic)<br>
+    * [Mission Scripts Dynamic Tutorial](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicTutorial)<br>
+    * [Mission Scripts Hints](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsHints)<br>
+    * [Mission Scripts Lookups](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsLookups)<br>
+  * [Mission Scripts Static](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsStatic)<br>
+* [Modding Graphics](https://github.com/Kromster80/kam_remake/wiki/Modding-graphics)<br>
+* [Project Compilation](https://github.com/Kromster80/kam_remake/wiki/ProjectCompilation)<br>
+* [Text Color](https://github.com/Kromster80/kam_remake/wiki/TextColor)<br>
