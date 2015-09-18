@@ -1,4 +1,4 @@
-Welcome to the kam_remake wiki!
+Welcome to the KaM Remake wiki!
 
 * [AI](https://github.com/Kromster80/kam_remake/wiki/AI)
 * [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)
