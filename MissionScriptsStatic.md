@@ -3,7 +3,6 @@
 
 | Command | Original | Remake | Description |
 | ------- | -------- | ------ | ----------- |
-| **Misc**|
 | `ADD_WARE_TO_LAST` | - | V | Adds wares to the last house |
 | `ADD_UNIT_TO_LAST` | - | V | Adds the specified unit type inside the last house. Only works for barracks and recruits so far |
 | `BLOCK_TRADE` | - | V | Blocks resources trade in Marketplace |
