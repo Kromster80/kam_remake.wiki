@@ -2,10 +2,9 @@
 All states parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
 States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
-```
-`if States.PlayerCount > 5 then
-	A := States.UnitCount(1);
-```
+
+    if States.PlayerCount > 5 then
+      A := States.UnitCount(1);
 
 | Ver<br>sion | StateDescription | Query parameters | Type of return value |
 | ------- | ---------------- | ---------------- | -------------------- |
