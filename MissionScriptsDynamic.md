@@ -84,7 +84,7 @@ The data can then be accessed and modified with the global variable `CampaignDat
 
 #####Events
 
-| Version | Event | Description | Parameters and types |
+| Ver<br>sion | Event | Description | Parameters and types |
 | ------- | ----- | ----------- | -------------------- |
 | 6570 | `OnBeacon` | Occurs when a player places a beacon on the map. | `aPlayerIndex: Integer; //Player who placed it` <br> `aX: Integer; //X coordinate of the beacon` <br> `aY: Integer; //Y coordinate of the beacon` |
 | 6114 | `OnHouseAfterDestroyed` | Occurs after a house is destroyed and has been completely removed from the game, meaning the area it previously occupied can be used. If you need more information about the house use the !OnHouseDestroyed event. | `aHouseType: Integer; //Type of the house` <br> `aOwner: Integer; //Index of player who owned it` <br> `aX: Integer; //X coordinate of the house` <br> `aY: Integer; //Y coordinate of the house` | 
@@ -122,7 +122,7 @@ Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so
 ####States
 All states parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
-| Version | StateDescription | Query parameters | Type of return value |
+| Ver<br>sion | StateDescription | Query parameters | Type of return value |
 | ------- | ---------------- | ---------------- | -------------------- |
 | - | `FindUnitInZone` |   |   |
 | 6216 | `ClosestGroup` | Returns the group of the specified player and group type that is closest to the specified coordinates, or -1 if no such group was found. If the group type is -1 any group type will be accepted | 1 - player index <br> 2 - X <br> 3 - Y <br> 4 - Group type | Integer |
@@ -238,7 +238,7 @@ States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
 ####Actions
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
-| Version | Action | Description | Parameters (Integer) | Return value () |
+| Vers<br>ion | Action | Description | Parameters (Integer) | Return value () |
 | ------- | ------ | ----------- | -------------------- | --------------- |
 | 6251 | `AIAutoAttackRange` | Sets AI auto attack range. AI groups will automatically attack if you are closer than this many tiles. | 1 - player index <br> 2 - range (1 to 20) |
 | 5924 | `AIAutoBuild` | Sets whether the AI should build and manage his own village | 1 - player index <br> 2 - Enabled: Boolean |
