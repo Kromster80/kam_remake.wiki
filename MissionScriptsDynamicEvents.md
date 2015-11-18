@@ -4,7 +4,7 @@ Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so
 
     procedure OnHouseBuilt(aHouseID: Integer);
     begin
-    	//code
+      //code
     end;
 
 | Ver<br>sion | Event | Description | Parameters and types |
