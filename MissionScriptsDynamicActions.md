@@ -2,10 +2,9 @@
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
 Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
-```
-if States.GameTime = 300 then
-	Actions.PlayerDefeat(0); //Defeat 1st player
-```
+
+    if States.GameTime = 300 then
+      Actions.PlayerDefeat(0); //Defeat 1st player
 
 | Vers<br>ion | Action | Description | Parameters (Integer) | Return value () |
 | ------- | ------ | ----------- | -------------------- | --------------- |
