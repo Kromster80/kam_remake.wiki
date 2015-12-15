@@ -6,8 +6,8 @@ States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
     if States.PlayerCount > 5 then
       A := States.UnitCount(1);
 
-| Ver<br>sion | StateDescription | Query parameters | Type of return value |
-| ------- | ---------------- | ---------------- | -------------------- |
+| Ver<br>sion | State | Description | Query parameters | Type of return value |
+| ------- | ----- | ---------------- | ---------------- | -------------------- |
 | - | `FindUnitInZone` |   |   |
 | 6216 | `ClosestGroup` | Returns the group of the specified player and group type that is closest to the specified coordinates, or -1 if no such group was found. If the group type is -1 any group type will be accepted | 1 - player index <br> 2 - X <br> 3 - Y <br> 4 - Group type | Integer |
 | 6216 | `ClosestHouse` | Returns the house of the specified player and house type that is closest to the specified coordinates, or -1 if no such house was found. If the house type is -1 any house type will be accepted |1 - player index <br> 2 - X <br> 3 - Y <br> 4 - House type | Integer |
