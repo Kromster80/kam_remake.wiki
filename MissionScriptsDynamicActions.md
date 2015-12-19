@@ -76,7 +76,7 @@ Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
 | 5099 | HouseWareBlock<br><sub> Blocks a specific ware in a storehouse or barracks</sub> | <sub>aHouseID: Integer; <br> aWareType: Integer; <br> aBlocked: Boolean;</sub> | <sub></sub> |
 | 5165 | HouseWeaponsOrderSet<br><sub> Sets the amount of the specified weapon ordered to be produced in the specified house</sub> | <sub>aHouseID: Integer; <br> aWareType: Integer; <br> aAmount: Integer;</sub> | <sub></sub> |
 | 5099 | HouseWoodcutterChopOnly<br><sub> Sets whether a woodcutter's hut is on chop-only mode</sub> | <sub>aHouseID: Integer; <br> aChopOnly: Boolean;</sub> | <sub></sub> |
-| - | `HouseOwnerSet` | Take house from one player and give it to another |
+| - | HouseOwnerSet <br><sub> Take house from one player and give it to another</sub> | <sub></sub> |
 | 6067 | Log<br><sub> Writes a line of text to the game log file. Useful for debugging. Note that many calls to this procedure will have a noticeable performance impact, as well as creating a large log file, so it is recommended you don't use it outside of debugging</sub> | <sub>aText: ; <br> AnsiString: ;</sub> | <sub></sub> |
 | 6587 | MapTileHeightSet<br><sub> Sets the height of the terrain at the top left corner (vertex) of the tile at the specified XY coordinates. Returns true if the change succeeded or false if it failed. The change will fail if it would cause a unit to become stuck or a house to be damaged</sub> | <sub>X: Integer; <br> Y: Integer; <br> Height: Integer; // Height (0..100)</sub> | <sub>Boolean</sub> |
 | 6587 | MapTileObjectSet<br><sub> Sets the terrain object on the tile at the specified XY coordinates. Object IDs can be seen in the map editor on the objects tab. Object 61 is "block walking". To set no object, use object type 255. Returns true if the change succeeded or false if it failed. The change will fail if it would cause a unit to become stuck or a house/field to be damaged</sub> | <sub>X: Integer; <br> Y: Integer; <br> Obj: Integer; // Object type (0..255)</sub> | <sub>Boolean</sub> |
@@ -115,6 +115,6 @@ Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
 | 5057 | UnitHungerSet<br><sub> Sets the hunger level of the specified unit in ticks until death</sub> | <sub>aUnitID: Integer; <br> aHungerLevel: Integer; // Hunger level (ticks until death)</sub> | <sub></sub> |
 | 5099 | UnitKill<br><sub> Kills the specified unit. Silent means the death animation (ghost) and sound won't play</sub> | <sub>aUnitID: Integer; <br> aSilent: Boolean;</sub> | <sub></sub> |
 | 5057 | UnitOrderWalk<br><sub> Order the specified unit to walk somewhere. Note: Only works on idle units so as not to interfere with game logic and cause crashes. Returns true on success or false on failure.</sub> | <sub>aUnitID: Integer; <br> X: Word; <br> Y: Word;</sub> | <sub>Boolean</sub> |
-| - | `UnitLock` | Lock out the unit from game updates and make it manually scriptable (?) |
-| - | `UnitOwnerSet` | Take unit from one player and give it to another |
-| - | `UnitPositionSet` | Magically move unit from one place to another (?) |
+| - | UnitLock <br><sub> Lock out the unit from game updates and make it manually scriptable (?)</sub> | <sub></sub> |
+| - | UnitOwnerSet <br><sub> Take unit from one player and give it to another</sub> | <sub></sub> |
+| - | UnitPositionSet <br><sub> Magically move unit from one place to another (?)</sub> | <sub></sub> |
