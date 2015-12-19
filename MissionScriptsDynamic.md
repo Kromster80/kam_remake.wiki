@@ -232,7 +232,7 @@ All states parameters are numeric and get mapped to unit/house types according t
 
 States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
 ```pascal
-`if States.PlayerCount > 5 then
+if States.PlayerCount > 5 then
 	A := States.UnitCount(1);
 ```
 ####Actions
