@@ -7,6 +7,8 @@ Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
       Actions.PlayerDefeat(0); //Defeat 1st player
 ```
 
+<sub>"-" Means this will not be implemented.</sub>
+
 | Ver<br>sion | Action Description | Parameters<br>and types | Returns |
 | ------- | --------------- | -------------------- | ------- |
 | 6251 | AIAutoAttackRange<br><sub> Sets AI auto attack range. AI groups will automatically attack if you are closer than this many tiles.</sub> | <sub>aPlayer: Byte; <br> aRange: Word; // Range (1 to 20)</sub> | <sub></sub> |
