@@ -118,7 +118,7 @@ Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so
     begin
     	//code
     end;
-
+```
 ####States
 All states parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
