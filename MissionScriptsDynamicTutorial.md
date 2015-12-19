@@ -21,7 +21,7 @@ Next, lets write your first script!
  * Then browse to "Maps\Hello World" in your KaM Remake folder, which is where ever you have the KaM Remake installed (possibly C:\KaM Remake or C:\Program Files\KaM Remake)
  * Make a new file in Notepad++ and save it in that folder as "Hello World.script".
  * Put this into the file:
-```
+```pascal
 procedure OnTick;
 begin
   if States.GameTime = 10 then
@@ -54,7 +54,7 @@ Now I'll explain each line of the code:
  * _Actions.!ShowMsg(0, 'Hello World');_ - This line sends a message to player 0 (player 1 in the map editor, script players are zero based) with the text "Hello World".
 
 Now lets try some more complicated expressions. Lets show a message every 30 seconds if the player has a school or an inn, but does not have a stonemason. Here is the code that would do that:
-```
+```pascal
 procedure OnTick;
 begin
   if (States.GameTime mod 300 = 0) 
@@ -69,7 +69,7 @@ end;
 
 Now lets do something more complicated. At the start of the mission we will give the player a group of 9 knights at 10;10 (X;Y). When the player builds a school we will order those knights to move to 20;20. Each time the player builds a house the script will congratulate him, and tell him if the knights were moved.
 Here is the script:
-```
+```pascal
 var Knights: Integer;
 
 procedure OnMissionStart;
