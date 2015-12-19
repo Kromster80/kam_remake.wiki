@@ -7,7 +7,7 @@
 ## Basics 
 ### Indentation 
 Using proper indentation makes your code much easier to read and results in less mistakes. Here is some badly indented code:
-```
+```pascal
 procedure OnMissionStart;
 var I: Integer;
 begin
@@ -21,7 +21,7 @@ end;
 end;
 ```
 And here is the same code with proper indentation:
-```
+```pascal
 procedure OnMissionStart;
 var I: Integer;
 begin
@@ -39,19 +39,19 @@ As you can see it is much easier to read. If you are using Notepad++ to edit you
 
 ### Shorter ways to write thing
 These two lines are equivalent:
-```
+```pascal
 if States.PlayerEnabled(1) = true then
 if States.PlayerEnabled(1) then
 ```
 Similarly these two lines are also equivalent:
-```
+```pascal
 if States.PlayerEnabled(1) = false then
 if not States.PlayerEnabled(1) then
 ```
 
 
 You don't need to have `begin...ends` if you only have one statement within them. For example this code:
-```
+```pascal
 procedure OnMissionStart;
 var I: Integer;
 begin
@@ -69,7 +69,7 @@ begin
 end;
 ```
 is equivalent to:
-```
+```pascal
 procedure OnMissionStart;
 var I: Integer;
 begin
@@ -81,7 +81,7 @@ begin
 end;
 ```
 You can create multiline comments using `{` and `}` like this:
-```
+```pascal
 { Comment line 1
   Comment line 2
   Comment line 3 }
@@ -89,7 +89,7 @@ You can create multiline comments using `{` and `}` like this:
 
 ### Booleans
 You can combine and nest logic opperators like AND, OR, NOT, etc. with brackets. Here is an example from an entry in the Scripted Mission Competition:
-```
+```pascal
 if (Passage1 <> -1) and (States.UnitOwner(Passage1) = 0) and (BarracksCreated = false) then
 begin
   TDLBarracks := Actions.GiveHouse(2, 21, 37, 41);
@@ -110,7 +110,7 @@ begin
 end;
 ```
 As you can see, the code within each if-statement does not change. We can therefore combine this into one big if-statement like this:
-```
+```pascal
 if not BarracksCreated 
 and (
        ((Passage1 <> -1) and (States.UnitOwner(Passage1) = 0))
@@ -124,7 +124,7 @@ begin
 end;
 ```
 Note that the spacing is not required and you could also write the if-statement like this:
-```
+```pascal
 if not BarracksCreated and (((Passage1 <> -1) and (States.UnitOwner(Passage1) = 0)) or ((Passage2 <> -1) and (States.UnitOwner(Passage2) = 0)) or ((Passage3 <> -1) and (States.UnitOwner(Passage3) = 0))) then
 ```
 But obviously it's much easier to read if you use spacing like I did in the first example.
@@ -138,7 +138,7 @@ You can make your text translatable using LIBX files. This is a requirement to h
 Create a blank text file _My Mission.eng.libx_ in your map folder, then run `TranslationManager.exe` from the main KaM Remake folder. In the top left select the libx file you just created for your map. In the bottom left you can see a list of strings in your translation files, each with a unique index starting at 0. Type the text on the right in the English section (you can choose which languages will be shown with the checkboxes). English is used as a fallback for missing languages so you must at least have an English translation. Click Insert New to add more strings. Save your work with File->Save.
 
 Then to use the strings in your code, use markup like this:
-```
+```pascal
 Actions.ShowMsg(-1, 'Here is the first LIBX string: <$0>. Next message will contain the second LIBX string');
 Actions.ShowMsg(-1, '<$1>');
 ```
@@ -148,23 +148,23 @@ The markup <$1> within a string will be automatically replaced with the LIBX str
 ### Translations - advanced
 
 When you want to translate a string like this:
-```
+```pascal
 Actions.ShowMsg(0, 'You must kill ' + IntToStr(SomeVar) + ' bowmen to win');
 ```
 The bad way to make this string translatable is placing two strings in your translation file 'You must kill' and 'bowmen to win':
-```
+```pascal
 Actions.ShowMsg(0, '<$1> ' + IntToStr(SomeVar) + ' <$2>');
 ```
 A better way to do it is to use one string like this: 'You must kill %d bowmen to win'. This allows your translators to understand the context and move the number due to grammatical differences in their language.
 There are "formatted" versions of commands like ShowMsg that replace %d with your number:
-```
+```pascal
 Actions.ShowMsgFormatted(0, '<$1>', [SomeVar]);
 ```
 For more information about format commands like %d, read: http://www.delphibasics.co.uk/RTL.asp?Name=Format
 
 ### Displaying time
 Format is also the best way to display times like 07:31 because it can add leading zeros automatically. For example:
-```
+```pascal
 Actions.OverlayTextSetFormatted(0, 'Time remaining: %.2d:%.2d', [Minutes, Seconds]);
 ```
 For more information about using format commands like %.2d, read: http://www.delphibasics.co.uk/RTL.asp?Name=Format
@@ -172,7 +172,7 @@ For more information about using format commands like %.2d, read: http://www.del
 
 ## Performance
 You can improve the performance of your script by running slow code occasionally rather than every tick. _mod_ returns the remainder of a division, which is useful in this case. Example:
-```
+```pascal
 procedure OnTick;
 begin
   //This will cause RunSlowCode to occur on ticks 10, 20, 30, etc.
@@ -183,7 +183,7 @@ end;
 However, that isn't ideal because the slow code can still cause the game to lag if it takes too long. Now you will have 9 smooth ticks and 1 slow tick, which can make the game feel choppy.
 
 You can do this even more effectively if your script involves updating something for multiple players
-```
+```pascal
 procedure OnTick;
 const USED_PLAYERS = 6; //Map only uses 6 locations
 var PlayerToUpdate: Integer;
@@ -196,7 +196,7 @@ end;
 This means that each tick only 1 player is updated. It balances the load so all ticks do about the same amount of processing
 
 Of course it doesn't have to be players, if you have 10 objectives numbered 0..9 which are slow to evaluate you could do something like this:
-```
+```pascal
 procedure OnTick;
 begin
   CheckObjective(States.GameTime mod 10);
@@ -209,7 +209,7 @@ end;
 Records are a good way to make your code neater and easier to understand. You can define your own records to group variables together. This is especially useful when the variables are in arrays. By convention, new type definiations like records start with T, for example TMyOwnRecord. This makes them easy to distinguish.
 
 Here is an example of some code we want to neaten:
-```
+```pascal
 var
   EnemyStartX: array[1..10] of Integer;
   EnemyStartY: array[1..10] of Integer;
@@ -226,7 +226,7 @@ end;
 ```
 
 Here is a way to write the same code using records:
-```
+```pascal
 type TEnemy = record
   StartX: Integer;
   StartY: Integer;
@@ -246,7 +246,7 @@ begin
 end;
 ```
 You can also pass a record as a parameter to a procedure or function, as well as return them:
-```
+```pascal
 function GenerateBackupEnemy(EnemyToReinforce: TEnemy; NewUnit: Integer): TEnemy;
 begin
   //Generate and return another TEnemy using the provided NewUnit that will defend next to the existing TEnemy
@@ -261,7 +261,7 @@ end;
 Sometimes you want to do the same thing multiple times but with slight changes, so you copy a big block of code and modify it slightly. This makes your scripts much longer than necessary, easier to make mistakes and harder to maintain. If you find yourself copy-pasting the same piece of code multiple times (with only small changes) then there's probably a better way.
 
 Here is an example of some copy pasted code from an entry in the Scripted Mission Competition:
-```
+```pascal
 procedure SetUpTowerSpots;
 var 
 counter1, fastHouse: integer;
@@ -344,7 +344,7 @@ begin
 end;
 ```
 An easy way to make code like this smaller is to put the copy-paste code into a procedure and pass the parameters that change to the procedure:
-```
+```pascal
 procedure AddTower(X,Y, Index: Integer);
 var 
 counter1, fastHouse: integer;
