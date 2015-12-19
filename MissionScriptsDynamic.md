@@ -7,7 +7,7 @@ Missions can be easily extended with custom scripts to add special events to the
 Script has 3 ways of interacting with the game - **Events**, **States** and **Actions**. Events get called by the game when they happen. States are values that can be queried from the game. Actions are way to tell the game what to do. Scripts get verified on mission load and any errors are output in a message to a player.
 
 Script file consists of several parts:
-```
+```pascal
 //Global constants section,  accessible from any place in the script.
 //Useful to make parameters easy to change in one place.
 const MY_CONSTANT = 7; //by convention constants are written in upper case
@@ -35,7 +35,7 @@ begin
 end;
 ```
 Here is Battle Tutorial script explained:
-```
+```pascal
 procedure OnPlayerDefeated(aIndex: Integer);
 begin
 	if aIndex = 2 then Actions.ShowMsg(0, '<>');
@@ -55,7 +55,7 @@ Above line means that when `PlayerDefeated` event comes from the game, we check 
 ####Global campaign data
 This feature allows you to store data between missions in a campaign. First, create a file in your campaign folder `campaigndata.script`. In that file you must put the definition of the data you want to store. We recommend using a record so you can easily add more data in the future. Here is an example `campaigndata.script`:
 
-```
+```pascal
 record
 	Mission1: record
 		SoldiersRemaining: Integer;
@@ -113,7 +113,7 @@ The data can then be accessed and modified with the global variable `CampaignDat
 | 5057 | `OnWarriorEquipped` | Occurs when player equips a warrior | `aUnitID: Integer; //UnitID of the warrior that was equipped` <br> `aGroupID: Integer; //GroupID of the warrior that was equipped` |
 
 Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so:
-
+```pascal
     procedure OnHouseBuilt(aHouseID: Integer);
     begin
     	//code
@@ -231,7 +231,7 @@ All states parameters are numeric and get mapped to unit/house types according t
 | 6001 | `WareTypeName` | Returns the the translated name of the specified ware type. Note: To ensure multiplayer consistency the name is returned as a number encoded within a markup which is decoded on output, not the actual translated text. Therefore string operations like !LowerCase will not work. | 1 - Ware type | !AnsiString |
 
 States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
-```
+```pascal
 `if States.PlayerCount > 5 then
 	A := States.UnitCount(1);
 ```
@@ -352,7 +352,7 @@ All action parameters are numeric and get mapped to unit/house types according t
 | - | `UnitPositionSet` | Magically move unit from one place to another (?) |
 
 Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
-```
+```pascal
 if States.GameTime = 300 then
 	Actions.PlayerDefeat(0); //Defeat 1st player
 ```
