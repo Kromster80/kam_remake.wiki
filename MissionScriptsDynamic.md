@@ -232,8 +232,8 @@ if States.PlayerCount > 5 then
 ####Actions
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
-| Ver<br>sion | Action Description | Parameters<br>and types | Returns |
-| ------- | --------------- | -------------------- | ------- |
+| Ver<br>sion | Action | Description | Parameters<br>and types | Returns |
+| ------- | ------ | --------- | -------------------- | ------- |
 | 6251 | AIAutoAttackRange<br><sub> Sets AI auto attack range. AI groups will automatically attack if you are closer than this many tiles.</sub> | <sub>aPlayer: Byte; <br> aRange: Word; // Range (1 to 20)</sub> | <sub></sub> |
 | 5924 | AIAutoBuild<br><sub> Sets whether the AI should build and manage his own village</sub> | <sub>aPlayer: Byte; <br> aAuto: Boolean;</sub> | <sub></sub> |
 | 5924 | AIAutoDefence<br><sub> Sets whether the AI should position his soldiers automatically</sub> | <sub>aPlayer: Byte; <br> aAuto: Boolean;</sub> | <sub></sub> |
