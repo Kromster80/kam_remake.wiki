@@ -116,8 +116,8 @@ Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so
 ####States
 All states parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
-| Ver<br>sion | StateDescription | Query parameters | Type of return value |
-| ------- | ---------------- | ---------------- | -------------------- |
+| Ver<br>sion | State | Description | Query parameters | Type of return value |
+| ------- | ----- | ----------- | ---------------- | -------------------- |
 | - | `FindUnitInZone` |   |   |
 | 6216 | `ClosestGroup` | Returns the group of the specified player and group type that is closest to the specified coordinates, or -1 if no such group was found. If the group type is -1 any group type will be accepted | 1 - player index <br> 2 - X <br> 3 - Y <br> 4 - Group type | Integer |
 | 6216 | `ClosestHouse` | Returns the house of the specified player and house type that is closest to the specified coordinates, or -1 if no such house was found. If the house type is -1 any house type will be accepted |1 - player index <br> 2 - X <br> 3 - Y <br> 4 - House type | Integer |
@@ -232,8 +232,8 @@ if States.PlayerCount > 5 then
 ####Actions
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
-| Ver<br>sion | Action | Description | Parameters<br>and types | Returns |
-| ------- | ------ | --------- | -------------------- | ------- |
+| Ver<br>sion | Action Description | Parameters<br>and types | Returns |
+| ------- | --------------- | -------------------- | ------- |
 | 6251 | AIAutoAttackRange<br><sub> Sets AI auto attack range. AI groups will automatically attack if you are closer than this many tiles.</sub> | <sub>aPlayer: Byte; <br> aRange: Word; // Range (1 to 20)</sub> | <sub></sub> |
 | 5924 | AIAutoBuild<br><sub> Sets whether the AI should build and manage his own village</sub> | <sub>aPlayer: Byte; <br> aAuto: Boolean;</sub> | <sub></sub> |
 | 5924 | AIAutoDefence<br><sub> Sets whether the AI should position his soldiers automatically</sub> | <sub>aPlayer: Byte; <br> aAuto: Boolean;</sub> | <sub></sub> |
