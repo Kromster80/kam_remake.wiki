@@ -74,9 +74,9 @@ States are queried in a form **States.STATE_NAME(STATE_PARAMETERS)** like so:
 | 4758 | PlayerColorText<br><sub> Get players color as text in hex format</sub> | <sub>aPlayer: Byte;</sub> | <sub>AnsiString // Player color</sub> |
 | 5057 | PlayerDefeated<br><sub> See if player was defeated</sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean // Defeated</sub> |
 | 5057 | PlayerEnabled<br><sub> Will be false if nobody selected that location in multiplayer</sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean // Enabled</sub> |
-| 5209 | PlayerGetAllGroups<br><sub> Returns an array with IDs for all the groups of the specified player</sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray // Array of group IDs</sub> |
-| 5209 | PlayerGetAllHouses<br><sub> Returns an array with IDs for all the houses of the specified player</sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray // Array of house IDs</sub> |
-| 5165 | PlayerGetAllUnits<br><sub> Returns an array with IDs for all the units of the specified player</sub> | <sub>aPlayer: Byte;</sub> | <sub>TIntegerArray // Array of unit IDs</sub> |
+| 5209 | PlayerGetAllGroups<br><sub> Returns an array with IDs for all the groups of the specified player</sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer // Array of group IDs</sub> |
+| 5209 | PlayerGetAllHouses<br><sub> Returns an array with IDs for all the houses of the specified player</sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer // Array of house IDs</sub> |
+| 5165 | PlayerGetAllUnits<br><sub> Returns an array with IDs for all the units of the specified player</sub> | <sub>aPlayer: Byte;</sub> | <sub>array of Integer // Array of unit IDs</sub> |
 | 5927 | PlayerIsAI<br><sub> Wherever player is controlled by AI</sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean // Player is AI</sub> |
 | 5057 | PlayerName<br><sub> Get name of player as a string (for multiplayer)</sub> | <sub>aPlayer: Byte;</sub> | <sub>AnsiString // Player name</sub> |
 | 4545 | PlayerVictorious<br><sub> See if player is victorious</sub> | <sub>aPlayer: Byte;</sub> | <sub>Boolean // Victorious</sub> |
