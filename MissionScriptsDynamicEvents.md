@@ -20,6 +20,12 @@ Events are written in a form **procedure EVENT_NAME(EVENT_PARAMETERS);** like so
 | 6298 | OnHousePlanRemoved<br><sub> Occurs when player has removed a house plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word; <br> aType: THouseType;</sub> |
 | 6216 | OnMarketTrade<br><sub> Occurs when a trade happens in a market (at the moment when resources are exchanged by serfs).</sub> | <sub>aMarket: Integer; <br> aFrom: TWareType; <br> aTo: TWareType;</sub> |
 | 5057 | OnMissionStart<br><sub> Occurs immediately after the mission is loaded.</sub> | <sub></sub> |
+| | OnPlanRoadPlaced<br><sub> Occurs when player has placed a road plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> |
+| | OnPlanRoadRemoved<br><sub> Occurs when player has removed a road plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> |
+| | OnPlanFieldPlaced<br><sub> Occurs when player has placed a field plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> |
+| | OnPlanFieldRemoved<br><sub> Occurs when player has removed a field plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> |
+| | OnPlanWineFieldPlaced<br><sub> Occurs when player has placed a wine field plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> |
+| | OnPlanWineFieldRemoved<br><sub> Occurs when player has removed a wine field plan.</sub> | <sub>aPlayer: Integer; <br> aX: Word; <br> aY: Word;</sub> |
 | 5057 | OnPlayerDefeated<br><sub> Occurs when certain player has been defeated. Defeat conditions are checked separately by Player AI.</sub> | <sub>aPlayer: Integer;</sub> |
 | 5057 | OnPlayerVictory<br><sub> Occurs when certain player is declared victorious. Victory conditions are checked separately by Player AI.</sub> | <sub>aPlayer: Integer;</sub> |
 | 5057 | OnTick<br><sub> Occurs every game logic update.</sub> | <sub></sub> |
