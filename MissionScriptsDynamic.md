@@ -76,7 +76,10 @@ The data can then be accessed and modified with the global variable `CampaignDat
 
 
 ####Other resources
- * **Lookup tables** (unit/house/ware types): [MissionScriptsLookups](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsLookups)
- * **Scripting tutorial**: [MissionScriptsDynamicTutorial](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicTutorial)
+ * **Events list**: [MissionScriptsDynamicEvents](MissionScriptsDynamicEvents)
+ * **States list**: [MissionScriptsDynamicStates](MissionScriptsDynamicStates)
+ * **Actions list**: [MissionScriptsDynamicActions](MissionScriptsDynamicActions)
+ * **Lookup tables** (unit/house/ware types): [MissionScriptsLookups](MissionScriptsLookups)
+ * **Scripting tutorial**: [MissionScriptsDynamicTutorial](MissionScriptsDynamicTutorial)
  * **Scripting hints**: [MissionScriptsHints](MissionScriptsHints)
  * **Language reference**: [Delphi basics](http://www.delphibasics.co.uk/) (note: our scripts don't have all the features of Delphi, but this is still a useful reference)
