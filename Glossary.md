@@ -36,3 +36,4 @@ Additional acronyms used in chat:
 * **G+** – Google+
 * **FB** – Facebook
 * **VK** – Vkontakte
+* **TS** – TeamSpeak
