@@ -1,15 +1,15 @@
 
 #### Entities
 * **Dynamic Script**
-* **Group**
-* **Hand**
-* **MapObject**
-* **NavMesh**
-* **Resource**
-* **Static Script**
+* **Group** - group of warriors
+* **Hand** - player and his assets in game (e.g. Red or Blue), controlled by human or AI.
+* **MapObject** - on-map object (trees, stones, etc)
+* **NavMesh** - Navigaion Mesh. Used by AI to plan defences
+* **Resource** - on-map resources (iron, coal, gold)
+* **Static Script** - mission script in DAT file
 * **Terrain**
 * **Unit**
-* **Ware**
+* **Ware** - goods that houses produce and which serf transport (wood, stone, flour, wine, axes, etc)
 
 #### Terms
 Ingame terms used in the code:
