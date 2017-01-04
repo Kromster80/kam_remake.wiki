@@ -10,6 +10,7 @@ Welcome to the KaM Remake wiki!
   * [Mission Description](https://github.com/Kromster80/kam_remake/wiki/MissionDescription)<br>
   * [Mission Scripts Dynamic](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamic)<br>
     * [Mission Scripts Dynamic Events](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicEvents)<br>
+    * [Mission Scripts Dynamic Events (rus)](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicEvents-(rus))<br>
     * [Mission Scripts Dynamic States](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicStates)<br>
     * [Mission Scripts Dynamic Actions](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicActions)<br>
     * [Mission Scripts Dynamic Tutorial](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicTutorial)<br>
