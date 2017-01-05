@@ -6,8 +6,8 @@ Keyboard shortcuts and mouse controls list
 <b>F1-F4</b> opens corresponding tab in the gameplay menu<br>
 <b>F5-F8</b> sets the game pace by x1 / x3 / x6 / x10<br>
 <b>F11</b> will show debugging panel and menu<br>
-<b>1-9</b> will select units or houses assigned to with Ctrl + 1-9 keys<br>
-<b>Shift + 1-9</b> will link selected warriors group to group assigned to with Ctrl + 1-9 keys<br>
+<b>1-9, 0</b> will select units or houses assigned to with Ctrl + 1-9, 0 keys<br>
+<b>Shift + 1-9, 0</b> will link selected warriors group to group assigned to with Ctrl + 1-9, 0 keys<br>
 <b>B</b> will place a beacon on map that your allies can see<br>
 <b>Spacebar</b> will center the screen on last placed beacon or alert<br>
 <b>P</b> pauses the game<br>
@@ -15,6 +15,7 @@ Keyboard shortcuts and mouse controls list
 
 <b>H</b> order selected warriors group to halt (stop)<br>
 <b>S</b> order selected warriors group to split into two groups<br>
+<b>Ctrl + S</b> order selected warriors group to split into two groups, one of them consists of only one warrior<br>
 <b>L</b> order selected warriors group to link with another group<br>
 <b>F</b> order to supply selected warriors group with food<br>
 <b>X</b> order selected warriors group to start storm attack<br>
@@ -33,4 +34,24 @@ Keyboard shortcuts and mouse controls list
 <b>Backspace</b> will reset zoom back to 100%<br>
 <b>Left click</b> selects items, places build orders, orders production x1<br>
 <b>Right click</b> cancels build order, places orders for troops, orders production x10<br>
-<b>Shift + Right click</b> orders production x100<br>
+<b>Shift + Left click</b> orders production x100<br>
+<b>Shift + Right click</b> orders production x1000<br>
+
+####School training orders
+When clicked on train button:
+- <b>Left click</b> add Unit to queue (default behaviour)
+- <b>Right click</b> fills empty positions of queue with selected unit
+- <b>Shift + Left click</b> change last unit order to 0. If there was other unit already training, then cancel it and and train selected unit instead. All units in training queue go down to next position in queue (if unit had 2nd position in queue then it become 3rd)
+- <b>Ctrl + Left click</b> then change last unit order to 1. Similar to previous option, the only difference, that you do not cancel current training process.
+
+When clicked on units icons in queue:
+- <b>Left click</b> removes clicked unit from queue
+- <b>Right click</b> removes clicked unit and all units to the right from him
+- <b>Shift or Ctrl + Left click</b> applies same logic as when clicked on train button
+
+####Map Editor
+<b>Ctrl + Z</b>shortcut to Undo button on the terrain panel
+<b>Ctrl + Y</b>shortcut to Redo button on the terrain panel
+
+
+
