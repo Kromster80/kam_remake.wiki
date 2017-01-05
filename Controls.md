@@ -50,8 +50,8 @@ When clicked on units icons in queue:
 - <b>Shift or Ctrl + Left click</b> applies same logic as when clicked on train button
 
 ####Map Editor
-<b>Ctrl + Z</b>shortcut to Undo button on the terrain panel
-<b>Ctrl + Y</b>shortcut to Redo button on the terrain panel
+<b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
+<b>Ctrl + Y</b> shortcut to Redo button on the terrain panel<br>
 
 
 
