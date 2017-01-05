@@ -11,7 +11,7 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>B</b> will place a beacon on map that your allies can see<br>
 <b>Spacebar</b> will center the screen on last placed beacon or alert<br>
 <b>P</b> pauses the game<br>
-<b>T</b> while pressed will show teamnames over units in multiplayer<br>
+<b>T</b> while pressed will show team names over units in multiplayer<br>
 
 <b>H</b> order selected warriors group to halt (stop)<br>
 <b>S</b> order selected warriors group to split into two groups<br>
