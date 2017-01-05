@@ -13,17 +13,6 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>P</b> pauses the game<br>
 <b>T</b> while pressed will show team names over units in multiplayer<br>
 
-<b>H</b> order selected warriors group to halt (stop)<br>
-<b>S</b> order selected warriors group to split into two groups<br>
-<b>Ctrl + S</b> order selected warriors group to split into two groups, one of them consists of only one warrior<br>
-<b>L</b> order selected warriors group to link with another group<br>
-<b>F</b> order to supply selected warriors group with food<br>
-<b>X</b> order selected warriors group to start storm attack<br>
-<b>+</b> order selected group to add a line<br> 
-<b>-</b> order selected group to withdraw a line<br>
-<b><</b> order to rotate selected group clockswise<br> 
-<b>></b> order to rotate selected group counterclockswise<br>
-
 <b>Del</b> deletes the open message in game<br>
 <b>Spacebar</b> goes to the location of the open message in game<br>
 <b>Cursor keys</b> cursor keys will move you around the map<br>
@@ -36,6 +25,18 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>Right click</b> cancels build order, places orders for troops, orders production x10<br>
 <b>Shift + Left click</b> orders production x100<br>
 <b>Shift + Right click</b> orders production x1000<br>
+
+###Group controls:
+<b>H</b> order selected warriors group to halt (stop)<br>
+<b>S</b> order selected warriors group to split into two groups<br>
+<b>Ctrl + S</b> order selected warriors group to split into two groups, one of them consists of only one warrior<br>
+<b>L</b> order selected warriors group to link with another group<br>
+<b>F</b> order to supply selected warriors group with food<br>
+<b>X</b> order selected warriors group to start storm attack<br>
+<b>+</b> order selected group to add a line<br> 
+<b>-</b> order selected group to withdraw a line<br>
+<b><</b> order to rotate selected group clockswise<br> 
+<b>></b> order to rotate selected group counterclockswise<br>
 
 ####School training orders
 When clicked on train button:
