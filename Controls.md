@@ -5,7 +5,7 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>Esc</b> closes the open message or active tab in the game menu<br>
 <b>F1-F4</b> opens corresponding tab in the gameplay menu<br>
 <b>F5-F8</b> sets the game pace to x1 / x3 / x6 / x10 (speedup multiplier can be changed in INI file)<br>
-<b>F11</b> will show debugging panel and menu<br>
+<b>F11</b> will show developers panel and menu<br>
 <b>1-9, 0</b> will select units or houses assigned to with Ctrl + 1-9, 0 keys<br>
 <b>Shift + 1-9, 0</b> will link selected warriors group to group assigned to with Ctrl + 1-9, 0 keys<br>
 <b>B</b> will place a beacon on map that your allies can see<br>
