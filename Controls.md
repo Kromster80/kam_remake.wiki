@@ -1,4 +1,4 @@
-Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be changed via options menu in game.
+Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be changed via options menu in the game.
 
 ### List of controls and shortcuts available in game
 
