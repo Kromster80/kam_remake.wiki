@@ -50,6 +50,9 @@ When clicked on units icons in queue:
 - <b>Right click</b> removes clicked unit and all units to the right from him
 - <b>Shift or Ctrl + Left click</b> applies same logic as when clicked on train button
 
+####While Spectating or watching Replay
+- <b>Ctrl</b> + <b>Left Click</b>/<b>Select by Keyboard</b> player to spectate in dropbox: change screen position to selected player
+
 ####Map Editor
 <b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
 <b>Ctrl + Y</b> shortcut to Redo button on the terrain panel<br>
