@@ -16,6 +16,7 @@ Welcome to the KaM Remake wiki!
     * [Mission Scripts Dynamic Tutorial](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsDynamicTutorial)<br>
     * [Mission Scripts Hints](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsHints)<br>
     * [Mission Scripts Lookups](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsLookups)<br>
+    * [Mission Scripts Lookups (rus)](https://github.com/Kromster80/kam_remake/wiki/Mission-Scripts-Lookups-(rus))<br>
   * [Mission Scripts Static](https://github.com/Kromster80/kam_remake/wiki/MissionScriptsStatic)<br>
 * [Modding Graphics](https://github.com/Kromster80/kam_remake/wiki/Modding-graphics)<br>
 * [Project Compilation](https://github.com/Kromster80/kam_remake/wiki/ProjectCompilation)<br>
