@@ -56,6 +56,7 @@ When clicked on units icons in queue:
 ####Map Editor
 <b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
 <b>Ctrl + Y</b> shortcut to Redo button on the terrain panel<br>
+<b>Shift + Right click</b> when barracks or woodcutters is selected sets rally or cutting point respectively.
 
 
 
