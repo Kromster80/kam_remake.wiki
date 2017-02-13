@@ -79,6 +79,7 @@ The data can then be accessed and modified with the global variable `CampaignDat
  * **Events list**: [MissionScriptsDynamicEvents](MissionScriptsDynamicEvents)
  * **States list**: [MissionScriptsDynamicStates](MissionScriptsDynamicStates)
  * **Actions list**: [MissionScriptsDynamicActions](MissionScriptsDynamicActions)
+ * **Utils list**: [MissionScriptsDynamicUtils](MissionScriptsDynamicUtils)
  * **Lookup tables** (unit/house/ware types): [MissionScriptsLookups](MissionScriptsLookups)
  * **Scripting tutorial**: [MissionScriptsDynamicTutorial](MissionScriptsDynamicTutorial)
  * **Scripting hints**: [MissionScriptsHints](MissionScriptsHints)
