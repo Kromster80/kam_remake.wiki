@@ -29,7 +29,7 @@
 | 7000+ | MinInArrayI<br><sub> Returns min number of array elements</sub> | <sub>aArray: array of Integer;</sub> | <sub>Integer</sub> |
 | 7000+ | MinInArrayS<br><sub> Returns min number of array elements</sub> | <sub>aArray: array of Single;</sub> | <sub>Single</sub> |
 | 7000+ | MinS<br><sub> Returns min number of two specified</sub> | <sub>A: Single; <br> B: Single;</sub> | <sub>Single</sub> |
-| 7000+ | Power<br><sub>Exponentation, returns base "Base" raised to power "Exponent". F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>Base: Extended; <br> Exponent: Extended;</sub> | <sub>Extended</sub> |
+| 7000+ | Power<br><sub>Exponentation, returns base "Base" raised to power "Exp".<br>F.e. Power(3, 2) = 3^2 = 9</sub> | <sub>Base: Extended; <br> Exp: Extended;</sub> | <sub>Extended</sub> |
 | 7000+ | Sqr<br><sub> Returns A^2 = A*A</sub> | <sub>A: Extended;</sub> | <sub>Extended</sub> |
 | 7000+ | SumI<br><sub> Returns sum of the elements of requested array</sub> | <sub>aArray: array of Integer;</sub> | <sub>Integer</sub> |
 | 7000+ | SumS<br><sub> Returns sum of the elements of requested array</sub> | <sub>aArray: array of Single;</sub> | <sub>Single</sub> |
