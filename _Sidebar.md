@@ -1,5 +1,6 @@
 * [AI](https://github.com/Kromster80/kam_remake/wiki/AI)
 * [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)
+* [Campaigns rus](https://github.com/Kromster80/kam_remake/wiki/Campaigns-(rus))
 * [Contributions](https://github.com/Kromster80/kam_remake/wiki/Contributions)
 * [Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)
 * [Glossary](https://github.com/Kromster80/kam_remake/wiki/Glossary)
