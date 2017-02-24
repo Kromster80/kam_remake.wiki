@@ -2,6 +2,7 @@ Welcome to the KaM Remake wiki!
 
 * [AI](https://github.com/Kromster80/kam_remake/wiki/AI)<br>
 * [Campaigns](https://github.com/Kromster80/kam_remake/wiki/Campaigns)<br>
+* [Campaigns rus](https://github.com/Kromster80/kam_remake/wiki/Campaigns-(rus))<br>
 * [Contributions](https://github.com/Kromster80/kam_remake/wiki/Contributions)<br>
 * [Controls](https://github.com/Kromster80/kam_remake/wiki/Controls)<br>
 * [Glossary](https://github.com/Kromster80/kam_remake/wiki/Glossary)<br>
