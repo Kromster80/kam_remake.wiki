@@ -51,7 +51,7 @@ When clicked on units icons in queue:
 - <b>Shift or Ctrl + Left click</b> applies same logic as when clicked on train button
 
 ####While Spectating or watching Replay
-<b>Ctrl</b> + <b>Left Click</b> onto players dropbox: changes screen position to selected player
+<b>Double Click</b> on players dropbox: changes screen position to selected player
 
 ####Map Editor
 <b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
