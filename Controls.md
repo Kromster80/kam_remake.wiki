@@ -26,7 +26,7 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b>Shift + Left click</b> orders production x100<br>
 <b>Shift + Right click</b> orders production x1000<br>
 
-###Group controls:
+### Group controls:
 <b>H</b> order selected warriors group to halt (stop)<br>
 <b>S</b> order selected warriors group to split into two groups<br>
 <b>Ctrl + S</b> order selected warriors group to split into two groups, one of them consists of only one warrior<br>
@@ -38,7 +38,7 @@ Default keyboard shortcuts and mouse controls list. Keyboard hotkey's can be cha
 <b><</b> order to rotate selected group clockswise<br> 
 <b>></b> order to rotate selected group counterclockswise<br>
 
-####School training orders
+#### School training orders
 When clicked on train button:
 - <b>Left click</b> add Unit to queue (default behaviour)
 - <b>Right click</b> fills empty positions of queue with selected unit
@@ -50,10 +50,12 @@ When clicked on units icons in queue:
 - <b>Right click</b> removes clicked unit and all units to the right from him
 - <b>Shift or Ctrl + Left click</b> applies same logic as when clicked on train button
 
-####While Spectating or watching Replay
+#### While Spectating or watching Replay
+<b>Ctrl + Replay view/Spectating player hotkey</b><br />
+or<br />
 <b>Double Click</b> on players dropbox: changes screen position to selected player
 
-####Map Editor
+#### Map Editor
 <b>Ctrl + Z</b> shortcut to Undo button on the terrain panel<br>
 <b>Ctrl + Y</b> shortcut to Redo button on the terrain panel<br>
 <b>Shift + Right click</b> when barracks or woodcutters is selected sets rally or cutting point respectively.
