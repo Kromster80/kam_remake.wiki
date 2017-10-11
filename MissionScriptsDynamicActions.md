@@ -1,4 +1,4 @@
-####Actions
+#### Actions
 All action parameters are numeric and get mapped to unit/house types according to default tables used in DAT scripts.
 
 Actions are placed in a form **Actions.ACT_NAME(ACT_PARAMETERS);** like so:
