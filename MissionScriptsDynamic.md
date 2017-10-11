@@ -52,7 +52,7 @@ end;
 Above line means that when `PlayerDefeated` event comes from the game, we check the index of the player that was defeated (aIndex) and issue a command to show certain message to specified player (0, who is human). Also, each tick we check the games time and on tick 20 (2 seconds from mission starting) we show another message. Message text is retrieved from the mission's .LIBX file using the markup <$123> (fetches text ID 123 from LIBX), meaning it will be in the player's own language if a translation has been made.
 
 
-####Global campaign data
+#### Global campaign data
 This feature allows you to store data between missions in a campaign. First, create a file in your campaign folder `campaigndata.script`. In that file you must put the definition of the data you want to store. We recommend using a record so you can easily add more data in the future. Here is an example `campaigndata.script`:
 
 ```pascal
@@ -75,7 +75,7 @@ The data can then be accessed and modified with the global variable `CampaignDat
  * The user may go back and play an earlier mission, so it is advised to separate the data which each mission will modify, as shown in the above example. In other words, don't reuse the same structures in every mission since missions might be played out of order.
 
 
-####Other resources
+#### Other resources
  * **Events list**: [MissionScriptsDynamicEvents](MissionScriptsDynamicEvents)
  * **States list**: [MissionScriptsDynamicStates](MissionScriptsDynamicStates)
  * **Actions list**: [MissionScriptsDynamicActions](MissionScriptsDynamicActions)
